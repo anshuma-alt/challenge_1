@@ -174,3 +174,11 @@ html,body{
     background: #000;
     height: 2rem;
 }
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.the{
+    height: 0.1rem;
+}
